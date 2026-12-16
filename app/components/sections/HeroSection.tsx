@@ -8,7 +8,7 @@ const HeroSection = () => {
         <div className="text-center">
           <h1 className="text-5xl md:text-7xl font-bold text-foreground mb-6">
             The crypto app that'll
-            <span className="block text-transparent bg-clip-text bg-linear-to-r from-[#9f8bff] to-[#ff9ad5]">
+            <span className="block text-transparent bg-clip-text bg-linear-to-r from-[#9f8bff] to-[#ff9ad5] pt-2">
               take you places
             </span>
           </h1>
